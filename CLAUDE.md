@@ -72,7 +72,7 @@ Protected, for the maintainer: `.github/`, `.claude/`, `CLAUDE.md`, `README.md` 
   `@claude review` to run it again); `claude.yml` takes on `@claude …` requests and issues labelled `agent-ready`, issues
   of every kind (nothing here is belt code). Both only work on branches and pull requests; with `AGENT_PIPELINE` on,
   `agent-pipeline.yml` (every 15 minutes and after each review, check or fix) merges what is reviewed, green and up to date,
-  `agent-fix.yml` fixes remarks, failing checks and conflicts, and `dispatch.yml` starts the tasks of an approved Feature. Only the
+  `agent-fix.yml` fixes remarks, failing checks and conflicts, and `dispatch.yml` starts the tasks of an approved Feature (older ones; new features have no sub-issues). Only the
   rules themselves (`needs-maintainer`) wait for the maintainer; everything else stuck gets `stuck` for the PM. Until then the PM
   or the maintainer merges. New issues from outside:
   `triage.yml` (labels and one comment, never `agent-ready`).
