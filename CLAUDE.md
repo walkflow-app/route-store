@@ -14,6 +14,8 @@ public repository without the maintainer agreeing.
 - **One route per pull request**, from its own branch (`feat/route-<file name>`), title `feat: <name> in <place>`. CI fails a
   pull request that changes more than one file in `routes/`.
 - **Never touch `index.json`.** CI writes it after the merge.
+- **Push with the branch name**, never `HEAD`: `git push -u origin <branch>` (`-q` and `--force-with-lease` are fine). The
+  hook asks for `HEAD`, because it cannot see which branch that is.
 - **Making a route:** a spec in `specs/`, then `node scripts/make-route.mjs specs/<file>.json --dry` first, then with
   `--preview <file>.svg`, and look at the picture before opening a pull request. The script needs the app checked out at
   `../walkflow` with `npm ci` (or `--app` / `$WALKFLOW_APP`). Overpass often answers 502; the script retries, run it again.
