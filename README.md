@@ -147,8 +147,8 @@ store is what counts. `tests/make-route.test.mjs` tests the pieces on a made-up 
 
 Every new pull request gets a review by AI agents (`.github/workflows/agent-review.yml`): they check what this repository's
 `CLAUDE.md` asks for and post one comment with their verdict. Maintainers can ask for more with `@claude …` in a comment, or
-hand over an issue with the label `agent-ready` (`.github/workflows/claude.yml`); agents never take on issues labelled `safety`
-and never merge. Pull requests from forks are not reviewed by agents. GitHub reviews with
+hand over an issue with the label `agent-ready` (`.github/workflows/claude.yml`); features are built in a
+session, and agents never merge from this workflow. Pull requests from forks are not reviewed by agents. GitHub reviews with
 Sonnet only, once; a head commit with the line `Local-Review: done` is not reviewed there. The line is trusted: nothing checks that a review ran.
 
 A new issue from someone outside the project is sorted by `triage.yml`: an agent that can only read proposes labels,
