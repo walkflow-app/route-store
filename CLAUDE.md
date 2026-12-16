@@ -44,9 +44,10 @@ public repository without the maintainer agreeing.
   GitHub builds one issue and decides a small gap itself. Reviewers answer `OK`, `OK with remarks`, `changes needed` or
   `blocking` (a real defect only).
 - **Belt code** (`SAFETY` in `scripts/paths.mjs`): test first, never weaken a limit, a delay or a stop, reviewed by the safety
-  reviewer, label `needs-hardware`. Everything else is ordinary work, also when it lies nearby.
-- **The treadmill:** one guided session by the maintainer per release, only if belt code or a `needs-hardware` item is in it,
-  then one `/hardware-ok` on the release pull request after the last merge. Never per task or per merge.
+  reviewer. Everything else is ordinary work, also when it lies nearby.
+- **The treadmill:** only for what only a treadmill can show. A change in what the library sends to the belt or how it reads
+  the belt's reports gets the short check (walkflow's `HARDWARE-TESTS.md`) by the maintainer once before it is published; a
+  change to the app alone needs no session. `needs-hardware` is set on purpose, with the reason. The answer is `/hardware-ok`.
 - **Stop list** (only these wait for the maintainer): approving a feature; scope, non-goals, what a person sees; a new runtime
   dependency; data that leaves the device or a new third party; money or an account; the treadmill and `/hardware-ok`; facts only
   the maintainer has; secrets, settings, rulesets; publishing; the rules themselves (`CLAUDE.md`, `.claude/`, workflows, gates).
