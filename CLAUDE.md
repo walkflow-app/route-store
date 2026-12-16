@@ -12,7 +12,8 @@ public repository without the maintainer agreeing.
 ## Rules
 
 - **One route per pull request**, from its own branch (`feat/route-<file name>`), title `feat: <name> in <place>`. CI fails a
-  pull request that changes more than one file in `routes/`.
+  pull request that changes more than one file in `routes/`. The maintainer's own pull requests, those of their sessions
+  included, are exempt (work across all routes, such as a new language).
 - **Never touch `index.json`.** CI writes it after the merge.
 - **Push with the branch name**, never `HEAD`: `git push -u origin <branch>` (`-q` and `--force-with-lease` are fine). The
   hook asks for `HEAD`, because it cannot see which branch that is.
@@ -20,7 +21,7 @@ public repository without the maintainer agreeing.
   `--preview <file>.svg`, and look at the picture before opening a pull request. The script needs the app checked out at
   `../walkflow` with `npm ci` (or `--app` / `$WALKFLOW_APP`). Overpass often answers 502; the script retries, run it again.
 - **Facts only from sources you actually read** (e.g. Wikipedia), their URLs go into the spec's `sources`; where sources
-  disagree, say less. Texts in en, de, fr and uk; say in the pull request that fr and uk are not proofread by a native speaker.
+  disagree, say less. Texts in en, de, fr, uk and es; say in the pull request that fr, uk and es are not proofread by a native speaker.
 - What worked and what did not: lake loops with a shore path work; parks tend to wander off. City walks A→B snap their stops to
   graph nodes (a long bridge needs a node as a stop), `--streets` shows which streets the route takes, `spur` cuts short
   out-and-back side trips, a waypoint must be within 150 m of the route.

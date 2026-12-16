@@ -1,18 +1,20 @@
 {
   "format": "walkflow-route",
   "version": 1,
-  "revision": 1,
+  "revision": 2,
   "name": {
     "en": "Vienna Ringstraße Loop",
     "de": "Wiener-Ringstraße-Runde",
     "fr": "Tour du Ring de Vienne",
-    "uk": "Коло Рінгштрасе у Відні"
+    "uk": "Коло Рінгштрасе у Відні",
+    "es": "Vuelta a la Ringstraße de Viena"
   },
   "place": {
     "en": "Vienna, Austria",
     "de": "Wien, Österreich",
     "fr": "Vienne, Autriche",
-    "uk": "Відень, Австрія"
+    "uk": "Відень, Австрія",
+    "es": "Viena, Austria"
   },
   "country": "AT",
   "defaultSpeed": 4,
@@ -27,7 +29,8 @@
     "en": "The Ringstraße is a grand boulevard around Vienna’s Innere Stadt, built where the city walls once stood: begun in 1857 on the order of Emperor Franz Joseph I and opened in 1865. The loop closes along the Franz-Josefs-Kai by the Donaukanal.",
     "de": "Die Ringstraße ist ein Boulevard rund um die Wiener Innere Stadt, gebaut dort, wo einst die Stadtmauern standen: 1857 auf Anordnung von Kaiser Franz Joseph I. begonnen und 1865 eröffnet. Die Runde schließt sich über den Franz-Josefs-Kai am Donaukanal.",
     "fr": "Le Ring est un grand boulevard autour de l’Innere Stadt de Vienne, construit à l’emplacement des anciens remparts : commencé en 1857 sur ordre de l’empereur François-Joseph Ier et inauguré en 1865. La boucle se ferme par le Franz-Josefs-Kai, le long du Donaukanal.",
-    "uk": "Рінгштрасе — широкий бульвар навколо віденського Інненштадта, збудований на місці колишніх міських мурів: будівництво розпочалося 1857 року за наказом імператора Франца Йосифа I, відкрито 1865 року. Коло замикається вздовж набережної Франц-Йозефс-Кай біля Дунайського каналу."
+    "uk": "Рінгштрасе — широкий бульвар навколо віденського Інненштадта, збудований на місці колишніх міських мурів: будівництво розпочалося 1857 року за наказом імператора Франца Йосифа I, відкрито 1865 року. Коло замикається вздовж набережної Франц-Йозефс-Кай біля Дунайського каналу.",
+    "es": "La Ringstraße es un gran bulevar que rodea la Innere Stadt de Viena, construido donde estaban las murallas: se empezó en 1857 por orden del emperador Francisco José I y se inauguró en 1865. El recorrido se cierra por el Franz-Josefs-Kai, junto al Donaukanal."
   },
   "points": [
     [48.214552, 16.3638],

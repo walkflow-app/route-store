@@ -1,18 +1,20 @@
 {
   "format": "walkflow-route",
   "version": 1,
-  "revision": 1,
+  "revision": 2,
   "name": {
     "en": "Außenalster Loop",
     "de": "Außenalster-Runde",
     "fr": "Tour de l’Außenalster",
-    "uk": "Коло Ауссеральстера"
+    "uk": "Коло Ауссеральстера",
+    "es": "Vuelta al Außenalster"
   },
   "place": {
     "en": "Hamburg, Germany",
     "de": "Hamburg, Deutschland",
     "fr": "Hambourg, Allemagne",
-    "uk": "Гамбург, Німеччина"
+    "uk": "Гамбург, Німеччина",
+    "es": "Hamburgo, Alemania"
   },
   "country": "DE",
   "defaultSpeed": 4,
@@ -28,7 +30,8 @@
     "en": "The Außenalster is the larger of the two artificial lakes the Alster river forms in Hamburg: 1.64 km² and on average only about 2.5 m deep. Almost all of its banks are public, and the path around the lake is popular with joggers.",
     "de": "Die Außenalster ist der größere der beiden künstlichen Seen, die die Alster in Hamburg bildet: 1,64 km² groß und im Mittel nur etwa 2,5 m tief. Fast alle Ufer sind öffentlich zugänglich, und der Weg um den See ist bei Joggern beliebt.",
     "fr": "L’Außenalster est le plus grand des deux lacs artificiels que forme l’Alster à Hambourg : 1,64 km² et seulement environ 2,5 m de profondeur en moyenne. Presque toutes ses rives sont publiques, et le chemin qui en fait le tour est très prisé des joggeurs.",
-    "uk": "Ауссеральстер — більше з двох штучних озер, які річка Альстер утворює в Гамбурзі: 1,64 км² і в середньому лише близько 2,5 м завглибшки. Майже всі його береги відкриті для публіки, а стежка навколо озера дуже популярна серед бігунів."
+    "uk": "Ауссеральстер — більше з двох штучних озер, які річка Альстер утворює в Гамбурзі: 1,64 км² і в середньому лише близько 2,5 м завглибшки. Майже всі його береги відкриті для публіки, а стежка навколо озера дуже популярна серед бігунів.",
+    "es": "El Außenalster es el mayor de los dos lagos artificiales que forma el río Alster en Hamburgo: 1,64 km² y, de media, solo unos 2,5 m de profundidad. Casi todas sus orillas son públicas, y el camino que rodea el lago es muy popular entre quienes salen a correr."
   },
   "points": [
     [53.557064, 9.99794],

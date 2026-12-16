@@ -1,18 +1,20 @@
 {
   "format": "walkflow-route",
   "version": 1,
-  "revision": 1,
+  "revision": 2,
   "name": {
     "en": "Brandenburg Gate to Alexanderplatz",
     "de": "Vom Brandenburger Tor zum Alexanderplatz",
     "fr": "De la porte de Brandebourg à l’Alexanderplatz",
-    "uk": "Від Бранденбурзьких воріт до Александерплац"
+    "uk": "Від Бранденбурзьких воріт до Александерплац",
+    "es": "De la Puerta de Brandeburgo a Alexanderplatz"
   },
   "place": {
     "en": "Berlin, Germany",
     "de": "Berlin, Deutschland",
     "fr": "Berlin, Allemagne",
-    "uk": "Берлін, Німеччина"
+    "uk": "Берлін, Німеччина",
+    "es": "Berlín, Alemania"
   },
   "country": "DE",
   "defaultSpeed": 4,
@@ -27,7 +29,8 @@
     "en": "About 3.0 km (1.9 miles) through the middle of Berlin, from the Brandenburg Gate along Unter den Linden to the Cathedral on the Museum Island and on to the Alexanderplatz. A walk through two centuries of Berlin, from the Prussian boulevard to the East Berlin city centre.",
     "de": "Rund 3,0 km quer durch die Mitte Berlins: vom Brandenburger Tor die Straße Unter den Linden entlang, am Dom auf der Museumsinsel vorbei bis zum Alexanderplatz. Ein Spaziergang durch mehr als zwei Jahrhunderte Berliner Geschichte, vom preußischen Boulevard bis ins Zentrum des einstigen Ost-Berlin.",
     "fr": "Environ 3,0 km à travers le centre de Berlin : de la porte de Brandebourg, le long de l’avenue Unter den Linden, jusqu’à la cathédrale de l’île des Musées, puis à l’Alexanderplatz. Une promenade à travers plus de deux siècles d’histoire berlinoise, du boulevard prussien au cœur de l’ancien Berlin-Est.",
-    "uk": "Близько 3,0 км центром Берліна: від Бранденбурзьких воріт вулицею Унтер-ден-Лінден повз собор на Музейному острові до Александерплац. Прогулянка крізь понад два століття берлінської історії, від прусського бульвару до центру колишнього Східного Берліна."
+    "uk": "Близько 3,0 км центром Берліна: від Бранденбурзьких воріт вулицею Унтер-ден-Лінден повз собор на Музейному острові до Александерплац. Прогулянка крізь понад два століття берлінської історії, від прусського бульвару до центру колишнього Східного Берліна.",
+    "es": "Unos 3,0 km por el centro de Berlín, desde la Puerta de Brandeburgo por Unter den Linden hasta la catedral en la Isla de los Museos y después hasta Alexanderplatz. Un paseo por dos siglos de Berlín, del bulevar prusiano al centro de Berlín Este."
   },
   "waypoints": [
     {
@@ -36,13 +39,15 @@
         "en": "Brandenburg Gate",
         "de": "Brandenburger Tor",
         "fr": "Porte de Brandebourg",
-        "uk": "Бранденбурзькі ворота"
+        "uk": "Бранденбурзькі ворота",
+        "es": "Puerta de Brandeburgo"
       },
       "text": {
         "en": "Built 1789–1793 for Friedrich Wilhelm II to plans by Carl Gotthard Langhans; 20.3 m high. Schadow’s Quadriga on top shows the goddess Victoria. Napoleon took it to Paris in 1806, it came back in 1814. Until 1989 the gate stood on the border between East and West Berlin.",
         "de": "1789–1793 für Friedrich Wilhelm II. nach Plänen von Carl Gotthard Langhans gebaut, 20,3 m hoch. Schadows Quadriga zeigt die Siegesgöttin Victoria. Napoleon ließ sie 1806 nach Paris bringen, 1814 kehrte sie zurück. Bis 1989 stand das Tor an der Grenze zwischen Ost- und West-Berlin.",
         "fr": "Construite de 1789 à 1793 pour Frédéric-Guillaume II d’après Carl Gotthard Langhans ; 20,3 m de haut. La Quadrige de Schadow figure la déesse Victoria. Napoléon l’emporta à Paris en 1806, elle revint en 1814. Jusqu’en 1989, la porte se dressait à la frontière entre les deux Berlin.",
-        "uk": "Споруджені 1789–1793 років для Фрідріха Вільгельма II за проєктом Карла Готтгарда Лангганса, висота 20,3 м. Квадрига Шадова нагорі зображує богиню Вікторію. Наполеон вивіз її до Парижа 1806 року, 1814-го вона повернулася. До 1989 року ворота стояли на кордоні між Східним і Західним Берліном."
+        "uk": "Споруджені 1789–1793 років для Фрідріха Вільгельма II за проєктом Карла Готтгарда Лангганса, висота 20,3 м. Квадрига Шадова нагорі зображує богиню Вікторію. Наполеон вивіз її до Парижа 1806 року, 1814-го вона повернулася. До 1989 року ворота стояли на кордоні між Східним і Західним Берліном.",
+        "es": "Construida entre 1789 y 1793 para Federico Guillermo II según los planos de Carl Gotthard Langhans; mide 20,3 m de alto. La cuadriga de Schadow que la corona representa a la diosa Victoria. Napoleón se la llevó a París en 1806 y volvió en 1814. Hasta 1989 la puerta estuvo en la frontera entre Berlín Este y Berlín Oeste."
       }
     },
     {
@@ -51,13 +56,15 @@
         "en": "Bebelplatz",
         "de": "Bebelplatz",
         "fr": "Bebelplatz",
-        "uk": "Бебельплац"
+        "uk": "Бебельплац",
+        "es": "Bebelplatz"
       },
       "text": {
         "en": "Laid out from 1740 under Frederick the Great to plans by Knobelsdorff; the Royal Opera on its side opened in 1743. In the pavement a glass plate by Micha Ullman (1995) looks into an empty library with room for about 20,000 books, the number burned here in 1933.",
         "de": "Ab 1740 unter Friedrich dem Großen nach Plänen von Knobelsdorff angelegt; die Königliche Oper an der Seite war 1743 fertig. Im Pflaster blickt man durch eine Glasplatte von Micha Ullman (1995) in eine leere Bibliothek mit Platz für rund 20.000 Bücher, so viele wurden hier 1933 verbrannt.",
         "fr": "Aménagée à partir de 1740 sous Frédéric le Grand d’après les plans de Knobelsdorff ; l’Opéra royal, sur un côté, fut achevé en 1743. Dans le pavé, une plaque de verre de Micha Ullman (1995) donne sur une bibliothèque vide pouvant contenir environ 20 000 livres, le nombre de ceux brûlés ici en 1933.",
-        "uk": "Закладена 1740 року за Фрідріха Великого за проєктом Кнобельсдорфа; Королівську оперу збоку завершили 1743 року. У брукованій поверхні скляна плита Міхи Ульмана (1995) відкриває вигляд на порожню бібліотеку з місцем приблизно на 20 000 книг — стільки їх спалили тут 1933 року."
+        "uk": "Закладена 1740 року за Фрідріха Великого за проєктом Кнобельсдорфа; Королівську оперу збоку завершили 1743 року. У брукованій поверхні скляна плита Міхи Ульмана (1995) відкриває вигляд на порожню бібліотеку з місцем приблизно на 20 000 книг — стільки їх спалили тут 1933 року.",
+        "es": "Trazada a partir de 1740, bajo Federico el Grande, según los planos de Knobelsdorff; la Ópera Real, en uno de sus lados, se inauguró en 1743. En el pavimento, una placa de vidrio de Micha Ullman (1995) deja ver una biblioteca vacía con espacio para unos 20.000 libros, el número de los que se quemaron aquí en 1933."
       }
     },
     {
@@ -66,13 +73,15 @@
         "en": "Berlin Cathedral",
         "de": "Berliner Dom",
         "fr": "Cathédrale de Berlin",
-        "uk": "Берлінський собор"
+        "uk": "Берлінський собор",
+        "es": "Catedral de Berlín"
       },
       "text": {
         "en": "The present church was built 1894–1905 for Wilhelm II to plans by Julius Raschdorff and is 98 m high. The dome was badly hit in an air raid on 24 May 1944; the rebuilding of the interior was finished in 1993. The Lustgarten lies in front of it.",
         "de": "Der heutige Bau entstand 1894–1905 für Wilhelm II. nach Plänen von Julius Raschdorff und ist 98 m hoch. Bei einem Luftangriff am 24. Mai 1944 wurde die Kuppel schwer getroffen; der Wiederaufbau des Innenraums war 1993 abgeschlossen. Davor liegt der Lustgarten.",
         "fr": "L’édifice actuel fut construit de 1894 à 1905 pour Guillaume II d’après les plans de Julius Raschdorff et mesure 98 m de haut. La coupole fut gravement touchée lors d’un raid aérien le 24 mai 1944 ; la reconstruction de l’intérieur s’acheva en 1993. Devant se trouve le Lustgarten.",
-        "uk": "Нинішню будівлю звели 1894–1905 років для Вільгельма II за проєктом Юліуса Рашдорфа, її висота — 98 м. Під час нальоту 24 травня 1944 року купол сильно постраждав; відбудову інтер’єру завершили 1993 року. Перед собором розташований Люстгартен."
+        "uk": "Нинішню будівлю звели 1894–1905 років для Вільгельма II за проєктом Юліуса Рашдорфа, її висота — 98 м. Під час нальоту 24 травня 1944 року купол сильно постраждав; відбудову інтер’єру завершили 1993 року. Перед собором розташований Люстгартен.",
+        "es": "El templo actual se construyó entre 1894 y 1905 para Guillermo II según los planos de Julius Raschdorff y mide 98 m de alto. La cúpula sufrió graves daños en un ataque aéreo el 24 de mayo de 1944; la reconstrucción del interior terminó en 1993. Delante se extiende el Lustgarten."
       }
     },
     {
@@ -81,13 +90,15 @@
         "en": "Neptune Fountain",
         "de": "Neptunbrunnen",
         "fr": "Fontaine de Neptune",
-        "uk": "Фонтан Нептуна"
+        "uk": "Фонтан Нептуна",
+        "es": "Fuente de Neptuno"
       },
       "text": {
         "en": "Made by Reinhold Begas in 1888–1891 for the square in front of the Berlin Palace. After the war it was put up again in 1969 between the Marienkirche and the Rotes Rathaus. Four women on the rim stand for the rivers Rhine, Vistula, Oder and Elbe.",
         "de": "Von Reinhold Begas 1888–1891 für den Platz vor dem Berliner Schloss geschaffen. 1969 wurde er nach dem Krieg zwischen Marienkirche und Rotem Rathaus neu aufgestellt. Vier Frauenfiguren am Rand stehen für die Flüsse Rhein, Weichsel, Oder und Elbe.",
         "fr": "Œuvre de Reinhold Begas, réalisée en 1888–1891 pour la place devant le château de Berlin. Après la guerre, elle fut réinstallée en 1969 entre la Marienkirche et l’hôtel de ville rouge. Quatre figures féminines sur le bord représentent le Rhin, la Vistule, l’Oder et l’Elbe.",
-        "uk": "Створений Рейнгольдом Бегасом у 1888–1891 роках для площі перед Берлінським палацом. Після війни, 1969 року, його встановили заново між Маріенкірхе та Червоною ратушею. Чотири жіночі постаті на краю символізують річки Рейн, Віслу, Одер і Ельбу."
+        "uk": "Створений Рейнгольдом Бегасом у 1888–1891 роках для площі перед Берлінським палацом. Після війни, 1969 року, його встановили заново між Маріенкірхе та Червоною ратушею. Чотири жіночі постаті на краю символізують річки Рейн, Віслу, Одер і Ельбу.",
+        "es": "Obra de Reinhold Begas, realizada entre 1888 y 1891 para la plaza situada ante el Palacio de Berlín. Después de la guerra se volvió a instalar en 1969 entre la Marienkirche y el Ayuntamiento Rojo. Las cuatro mujeres del borde representan los ríos Rin, Vístula, Óder y Elba."
       }
     },
     {
@@ -96,13 +107,15 @@
         "en": "World Clock",
         "de": "Weltzeituhr",
         "fr": "Horloge universelle",
-        "uk": "Всесвітній годинник"
+        "uk": "Всесвітній годинник",
+        "es": "Reloj mundial"
       },
       "text": {
         "en": "The Urania World Clock was handed over on 30 September 1969, designed by Erich John. It is 10 m high, has 24 sides for the time zones and lists 146 places. It has long been one of Berlin’s best-known meeting points.",
         "de": "Die Urania-Weltzeituhr wurde am 30. September 1969 übergeben, entworfen von Erich John. Sie ist 10 m hoch, hat 24 Seiten für die Zeitzonen und nennt 146 Orte. Sie gilt seit Langem als einer der bekanntesten Treffpunkte Berlins.",
         "fr": "L’horloge universelle Urania fut inaugurée le 30 septembre 1969, conçue par Erich John. Haute de 10 m, elle compte 24 côtés pour les fuseaux horaires et cite 146 lieux. C’est depuis longtemps l’un des lieux de rendez-vous les plus connus de Berlin.",
-        "uk": "Годинник «Уранія» передали публіці 30 вересня 1969 року, його створив Еріх Йон. Він має висоту 10 м, 24 грані за кількістю часових поясів і називає 146 місць. Давно вважається одним із найвідоміших місць зустрічей у Берліні."
+        "uk": "Годинник «Уранія» передали публіці 30 вересня 1969 року, його створив Еріх Йон. Він має висоту 10 м, 24 грані за кількістю часових поясів і називає 146 місць. Давно вважається одним із найвідоміших місць зустрічей у Берліні.",
+        "es": "El reloj mundial Urania se entregó el 30 de septiembre de 1969 y lo diseñó Erich John. Mide 10 m de alto, tiene 24 caras para los husos horarios y enumera 146 lugares. Es desde hace mucho uno de los puntos de encuentro más conocidos de Berlín."
       }
     }
   ],

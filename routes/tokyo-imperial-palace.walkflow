@@ -1,18 +1,20 @@
 {
   "format": "walkflow-route",
   "version": 1,
-  "revision": 1,
+  "revision": 2,
   "name": {
     "en": "Imperial Palace Loop",
     "de": "Kaiserpalast-Runde Tokio",
     "fr": "Tour du palais impérial de Tokyo",
-    "uk": "Коло Імператорського палацу"
+    "uk": "Коло Імператорського палацу",
+    "es": "Vuelta al Palacio Imperial de Tokio"
   },
   "place": {
     "en": "Tokyo, Japan",
     "de": "Tokio, Japan",
     "fr": "Tokyo, Japon",
-    "uk": "Токіо, Японія"
+    "uk": "Токіо, Японія",
+    "es": "Tokio, Japón"
   },
   "country": "JP",
   "defaultSpeed": 4,
@@ -27,7 +29,8 @@
     "en": "The streets around the grounds of the Imperial Palace in Chiyoda, Tokyo. The palace is the main residence of the emperor of Japan and stands on the site of the former Edo Castle.",
     "de": "Die Straßen rund um das Gelände des Kaiserpalasts in Chiyoda, Tokio. Der Palast ist die Hauptresidenz des japanischen Kaisers und steht an der Stelle der früheren Burg Edo.",
     "fr": "Les rues autour des terrains du palais impérial, dans l’arrondissement de Chiyoda à Tokyo. Le palais est la résidence principale de l’empereur du Japon et se trouve sur le site de l’ancien château d’Edo.",
-    "uk": "Вулиці навколо території Імператорського палацу в районі Тійода в Токіо. Палац — головна резиденція імператора Японії, він стоїть на місці колишнього замку Едо."
+    "uk": "Вулиці навколо території Імператорського палацу в районі Тійода в Токіо. Палац — головна резиденція імператора Японії, він стоїть на місці колишнього замку Едо.",
+    "es": "Las calles que rodean los terrenos del Palacio Imperial, en Chiyoda, Tokio. El palacio es la residencia principal del emperador de Japón y se alza donde estuvo el antiguo castillo de Edo."
   },
   "points": [
     [35.693532, 139.753408],

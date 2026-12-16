@@ -40,7 +40,7 @@ export function previewComment({ gh, repo, pr, headRepo, headSha, dry = false })
 
   let body = null;
   if (routes.length > 1) {
-    body = note(`This pull request changes ${routes.length} route files. A pull request takes one route, so a review looks at one map and one set of texts: please split it up (the check of this pull request fails until you do).`);
+    body = note(`This pull request changes ${routes.length} route files. A pull request takes one route, so a review looks at one map and one set of texts: please split it up (the check of this pull request fails until you do; only the maintainer's pull requests may change several).`);
   } else if (kept.length === 1) {
     const file = kept[0].filename;
     if (!ROUTE_FILE.test(file)) {
