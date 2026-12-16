@@ -7,7 +7,7 @@
     "de": "Vom Hauptbahnhof zum Rijksmuseum",
     "fr": "De la gare centrale au Rijksmuseum",
     "uk": "Від Центрального вокзалу до Рейксмузею",
-    "es": "De la estación Central al Rijksmuseum"
+    "es": "De la Estación Central al Rijksmuseum"
   },
   "place": {
     "en": "Amsterdam, Netherlands",
@@ -31,7 +31,7 @@
     "de": "Rund 2,8 km vom Amsterdamer Hauptbahnhof über den Dam und entlang der Grachten der Altstadt zum schwimmenden Blumenmarkt und zum Rijksmuseum. Völlig eben; Vorsicht vor Fahrrädern.",
     "fr": "Environ 2,8 km depuis la gare centrale d’Amsterdam, par le Dam et le long des canaux du centre ancien, jusqu’au marché aux fleurs flottant et au Rijksmuseum. Entièrement plat ; attention aux vélos.",
     "uk": "Близько 2,8 км від Центрального вокзалу Амстердама через площу Дам і вздовж каналів старого центру до плавучого квіткового ринку та Рейксмузею. Усе рівно; стережіться велосипедів.",
-    "es": "Unos 2,8 km desde la estación central de Ámsterdam, pasando por la plaza Dam y a lo largo de los canales del casco antiguo, hasta el mercado flotante de las flores y el Rijksmuseum. Totalmente llano; cuidado con las bicicletas."
+    "es": "Unos 2,8 km desde la Estación Central de Ámsterdam, pasando por la plaza Dam y a lo largo de los canales del casco antiguo, hasta el mercado flotante de flores y el Rijksmuseum. Totalmente llano; cuidado con las bicicletas."
   },
   "waypoints": [
     {
@@ -75,7 +75,7 @@
         "de": "Schwimmender Blumenmarkt",
         "fr": "Marché aux fleurs flottant",
         "uk": "Плавучий квітковий ринок",
-        "es": "Mercado flotante de las flores"
+        "es": "Mercado flotante de flores"
       },
       "text": {
         "en": "The Bloemenmarkt on the Singel, between Muntplein and Koningsplein, has been here since 1862 and is the world’s only floating flower market. Today most stalls are souvenir shops; only a few still sell fresh flowers.",
@@ -99,7 +99,7 @@
         "de": "Per Beschluss von 1798 gegründet, 1800 in Den Haag eröffnet und 1808 nach Amsterdam verlegt. Pierre Cuypers’ Gebäude öffnete 1885; nach zehnjähriger Renovierung wurde es am 13. April 2013 wiedereröffnet. Rund 8.000 von einer Million Objekten sind ausgestellt, darunter Rembrandts Nachtwache.",
         "fr": "Fondé par une décision de 1798, ouvert à La Haye en 1800 puis transféré à Amsterdam en 1808. Le bâtiment de Pierre Cuypers ouvrit en 1885 ; après dix ans de rénovation, il rouvrit le 13 avril 2013. Environ 8 000 de ses un million d’objets sont exposés, dont La Ronde de nuit de Rembrandt.",
         "uk": "Заснований за ухвалою 1798 року, відкритий у Гаазі 1800-го і переїхав до Амстердама 1808 року. Будівля П’єра Кейпера відкрилася 1885-го; після десятирічного ремонту її знову відкрили 13 квітня 2013 року. З мільйона експонатів показують близько 8000, серед них «Нічну варту» Рембрандта.",
-        "es": "Fundado por un decreto de 1798, se abrió en La Haya en 1800 y se trasladó a Ámsterdam en 1808. El edificio de Pierre Cuypers se inauguró en 1885; tras una renovación de diez años reabrió el 13 de abril de 2013. Se exponen unas 8.000 de su millón de piezas, entre ellas La ronda de noche de Rembrandt."
+        "es": "Fundado por un decreto de 1798, se abrió en La Haya en 1800 y se trasladó a Ámsterdam en 1808. El edificio de Pierre Cuypers se inauguró en 1885; tras una renovación de diez años reabrió el 13 de abril de 2013. De su millón de piezas se exponen unas 8.000, entre ellas La ronda de noche de Rembrandt."
       }
     }
   ],
