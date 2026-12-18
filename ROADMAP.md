@@ -1,7 +1,7 @@
 # Roadmap
 
 What is being done on the route store, what comes next, and what may come later. The maintainer decides what moves into
-*Now*. The app has [its own roadmap](https://github.com/walkflow-app/walkflow/blob/main/ROADMAP.md). Last updated: 2026-12-16.
+*Now*. The app has [its own roadmap](https://github.com/walkflow-app/walkflow/blob/main/ROADMAP.md). Last updated: 2026-12-18.
 
 ## Now
 
@@ -18,6 +18,7 @@ Nothing in progress.
 
 ## Done recently
 
+- 2026-12-18: Spanish texts for all 21 routes, same facts and tracks, each revision up by one so an installed route can be updated ([#59](https://github.com/walkflow-app/route-store/pull/59)).
 - 2026-11-26: a route's default speed is capped at 8 km/h ([#46](https://github.com/walkflow-app/route-store/pull/46)).
 - 2026-11-25: city walks in Edinburgh ([#9](https://github.com/walkflow-app/route-store/pull/9)), Florence
   ([#10](https://github.com/walkflow-app/route-store/pull/10)), Paris ([#14](https://github.com/walkflow-app/route-store/pull/14)) and
