@@ -3,21 +3,23 @@
   "routes": [
     {
       "file": "amsterdam-centraal-rijksmuseum.walkflow",
-      "revision": 1,
-      "sha256": "5e975c08e1b5e35cf9ca1cd4fcd834f2ec6e15f9ee86443f5fb2a68dca9a2515",
-      "chars": 7771,
+      "revision": 2,
+      "sha256": "e0f25d1003756f4320c2b1806f91e7de10006e87b19523a9d51cb0baa4b7f806",
+      "chars": 9369,
       "length": 2787,
       "name": {
         "en": "Centraal Station to the Rijksmuseum",
         "de": "Vom Hauptbahnhof zum Rijksmuseum",
         "fr": "De la gare centrale au Rijksmuseum",
-        "uk": "Від Центрального вокзалу до Рейксмузею"
+        "uk": "Від Центрального вокзалу до Рейксмузею",
+        "es": "De la Estación Central al Rijksmuseum"
       },
       "place": {
         "en": "Amsterdam, Netherlands",
         "de": "Amsterdam, Niederlande",
         "fr": "Amsterdam, Pays-Bas",
-        "uk": "Амстердам, Нідерланди"
+        "uk": "Амстердам, Нідерланди",
+        "es": "Ámsterdam, Países Bajos"
       },
       "country": "NL",
       "tags": [
@@ -28,21 +30,23 @@
     },
     {
       "file": "berlin-brandenburger-tor-alexanderplatz.walkflow",
-      "revision": 1,
-      "sha256": "3b2712350bbdf8b61756331c1616706d4c372735b8464884457a53653053f300",
-      "chars": 9775,
+      "revision": 2,
+      "sha256": "2b4b864d7efdffd1c928e3415991af35a4a5edbe3cbc28737876509183e09334",
+      "chars": 11753,
       "length": 2979,
       "name": {
         "en": "Brandenburg Gate to Alexanderplatz",
         "de": "Vom Brandenburger Tor zum Alexanderplatz",
         "fr": "De la porte de Brandebourg à l’Alexanderplatz",
-        "uk": "Від Бранденбурзьких воріт до Александерплац"
+        "uk": "Від Бранденбурзьких воріт до Александерплац",
+        "es": "De la Puerta de Brandeburgo a Alexanderplatz"
       },
       "place": {
         "en": "Berlin, Germany",
         "de": "Berlin, Deutschland",
         "fr": "Berlin, Allemagne",
-        "uk": "Берлін, Німеччина"
+        "uk": "Берлін, Німеччина",
+        "es": "Berlín, Alemania"
       },
       "country": "DE",
       "tags": [
@@ -52,21 +56,23 @@
     },
     {
       "file": "berlin-schlachtensee.walkflow",
-      "revision": 1,
-      "sha256": "e33275dc57bf0de89484c2a9fc79ee2452dfcdd1b51884a370ff17de821bb526",
-      "chars": 7881,
+      "revision": 2,
+      "sha256": "606594db61dc1b1b401f088274ab421a7127c214b920c89c1b51a13d9b867caa",
+      "chars": 9060,
       "length": 5313,
       "name": {
         "en": "Schlachtensee Loop",
         "de": "Schlachtensee-Runde",
         "fr": "Tour du Schlachtensee",
-        "uk": "Коло озера Шлахтензе"
+        "uk": "Коло озера Шлахтензе",
+        "es": "Vuelta al Schlachtensee"
       },
       "place": {
         "en": "Berlin, Germany",
         "de": "Berlin, Deutschland",
         "fr": "Berlin, Allemagne",
-        "uk": "Берлін, Німеччина"
+        "uk": "Берлін, Німеччина",
+        "es": "Berlín, Alemania"
       },
       "country": "DE",
       "tags": [
@@ -77,21 +83,23 @@
     },
     {
       "file": "bled-lake-bled.walkflow",
-      "revision": 1,
-      "sha256": "b1552aedbafbf30a313cb7034f5333d89e31e72c963c52bef24cb5bbf8b383cd",
-      "chars": 9055,
+      "revision": 2,
+      "sha256": "d979ddf8f0241971c61996423e78585f96f32052e6c37288e383c967e13493c2",
+      "chars": 10399,
       "length": 5794,
       "name": {
         "en": "Lake Bled Loop",
         "de": "Bleder-See-Runde",
         "fr": "Tour du lac de Bled",
-        "uk": "Коло Блейського озера"
+        "uk": "Коло Блейського озера",
+        "es": "Vuelta al lago Bled"
       },
       "place": {
         "en": "Bled, Slovenia",
         "de": "Bled, Slowenien",
         "fr": "Bled, Slovénie",
-        "uk": "Блед, Словенія"
+        "uk": "Блед, Словенія",
+        "es": "Bled, Eslovenia"
       },
       "country": "SI",
       "tags": [
@@ -102,21 +110,23 @@
     },
     {
       "file": "budapest-vigado-margaret-bridge.walkflow",
-      "revision": 1,
-      "sha256": "07665a7c404e3fef623fec2daf6f8e5fe680ee34441ab86fbc3230c7c89adea6",
-      "chars": 9914,
+      "revision": 2,
+      "sha256": "421698200b0c2e5f8d94f57b70885ae4db0fc8baeb8148edb30b2cb2ed80796f",
+      "chars": 11822,
       "length": 3269,
       "name": {
         "en": "Vigadó to Margaret Bridge",
         "de": "Vom Vigadó zur Margaretenbrücke",
         "fr": "Du Vigadó au pont Marguerite",
-        "uk": "Від Віґадо до мосту Маргарити"
+        "uk": "Від Віґадо до мосту Маргарити",
+        "es": "Del Vigadó al puente Margarita"
       },
       "place": {
         "en": "Budapest, Hungary",
         "de": "Budapest, Ungarn",
         "fr": "Budapest, Hongrie",
-        "uk": "Будапешт, Угорщина"
+        "uk": "Будапешт, Угорщина",
+        "es": "Budapest, Hungría"
       },
       "country": "HU",
       "tags": [
@@ -127,21 +137,23 @@
     },
     {
       "file": "central-park-reservoir.walkflow",
-      "revision": 1,
-      "sha256": "de8dafdb056dfde768ad77210c7f90bd9c27f043bab44466f1ea03d1921b876f",
-      "chars": 4276,
+      "revision": 2,
+      "sha256": "475c19dce67719eff12040c3c26c43b7b3ba227020e8b01f7728c99e9037eb09",
+      "chars": 4700,
       "length": 2538,
       "name": {
         "en": "Central Park Reservoir Loop",
         "de": "Central-Park-Reservoir-Runde",
         "fr": "Tour du réservoir de Central Park",
-        "uk": "Коло водосховища Центрального парку"
+        "uk": "Коло водосховища Центрального парку",
+        "es": "Vuelta al Reservoir de Central Park"
       },
       "place": {
         "en": "New York, USA",
         "de": "New York, USA",
         "fr": "New York, États-Unis",
-        "uk": "Нью-Йорк, США"
+        "uk": "Нью-Йорк, США",
+        "es": "Nueva York, EE. UU."
       },
       "country": "US",
       "tags": [
@@ -152,21 +164,23 @@
     },
     {
       "file": "copenhagen-nyhavn-little-mermaid.walkflow",
-      "revision": 1,
-      "sha256": "86c6df929acd21d9cfee9fc73ba65388e16b8aa6d4dea7754ad34195ada5e0b5",
-      "chars": 9443,
+      "revision": 2,
+      "sha256": "a8de8f3503d27f44903d4dfd48bddf409d359895a16b52f03d11ea4400f83fba",
+      "chars": 11362,
       "length": 3124,
       "name": {
         "en": "Nyhavn to the Little Mermaid",
         "de": "Von Nyhavn zur Kleinen Meerjungfrau",
         "fr": "De Nyhavn à la Petite Sirène",
-        "uk": "Від Ньюгавна до Русалоньки"
+        "uk": "Від Ньюгавна до Русалоньки",
+        "es": "De Nyhavn a la Sirenita"
       },
       "place": {
         "en": "Copenhagen, Denmark",
         "de": "Kopenhagen, Dänemark",
         "fr": "Copenhague, Danemark",
-        "uk": "Копенгаген, Данія"
+        "uk": "Копенгаген, Данія",
+        "es": "Copenhague, Dinamarca"
       },
       "country": "DK",
       "tags": [
@@ -176,21 +190,23 @@
     },
     {
       "file": "edinburgh-greyfriars-holyrood.walkflow",
-      "revision": 1,
-      "sha256": "4eedc0730cf41809c4b70e2b591fc45e02434e6a403e1f20162de6de3bd19ea2",
-      "chars": 9747,
+      "revision": 2,
+      "sha256": "8fd8a19ede3c47d8531b5d20b45eeccf5c4fdac565345488fcd6bb2937879bcb",
+      "chars": 11751,
       "length": 2569,
       "name": {
         "en": "Greyfriars Bobby to Holyrood Palace",
         "de": "Von Greyfriars Bobby zum Holyrood Palace",
         "fr": "De Greyfriars Bobby au palais de Holyrood",
-        "uk": "Від Грейфрайєрс Боббі до палацу Голіруд"
+        "uk": "Від Грейфрайєрс Боббі до палацу Голіруд",
+        "es": "De Greyfriars Bobby al palacio de Holyrood"
       },
       "place": {
         "en": "Edinburgh, Scotland",
         "de": "Edinburgh, Schottland",
         "fr": "Édimbourg, Écosse",
-        "uk": "Единбург, Шотландія"
+        "uk": "Единбург, Шотландія",
+        "es": "Edimburgo, Escocia"
       },
       "country": "GB",
       "tags": [
@@ -201,21 +217,23 @@
     },
     {
       "file": "florence-station-palazzo-pitti.walkflow",
-      "revision": 1,
-      "sha256": "8121ed0f333409bd2b00d8532134b1e7947928f56172373876713d4031224726",
-      "chars": 10048,
+      "revision": 2,
+      "sha256": "9566c18b9d5eacda4392c2a72ea8adc6c620811ca5c3457772c88acf966da179",
+      "chars": 12088,
       "length": 2204,
       "name": {
         "en": "Santa Maria Novella Station to Palazzo Pitti",
         "de": "Vom Bahnhof Santa Maria Novella zum Palazzo Pitti",
         "fr": "De la gare Santa Maria Novella au palais Pitti",
-        "uk": "Від вокзалу Санта-Марія-Новелла до палацу Пітті"
+        "uk": "Від вокзалу Санта-Марія-Новелла до палацу Пітті",
+        "es": "De la estación Santa Maria Novella al Palazzo Pitti"
       },
       "place": {
         "en": "Florence, Italy",
         "de": "Florenz, Italien",
         "fr": "Florence, Italie",
-        "uk": "Флоренція, Італія"
+        "uk": "Флоренція, Італія",
+        "es": "Florencia, Italia"
       },
       "country": "IT",
       "tags": [
@@ -226,21 +244,23 @@
     },
     {
       "file": "hamburg-aussenalster.walkflow",
-      "revision": 1,
-      "sha256": "b9c536da6922238924464bde9e9aeb014dafb1a53e6266be04417e0e4d429426",
-      "chars": 6221,
+      "revision": 2,
+      "sha256": "bc4fe97e00f775461531ea12a2ba79f50556bcc1f94d23b6f7c4224c6c12f7ab",
+      "chars": 6561,
       "length": 7536,
       "name": {
         "en": "Außenalster Loop",
         "de": "Außenalster-Runde",
         "fr": "Tour de l’Außenalster",
-        "uk": "Коло Ауссеральстера"
+        "uk": "Коло Ауссеральстера",
+        "es": "Vuelta al Außenalster"
       },
       "place": {
         "en": "Hamburg, Germany",
         "de": "Hamburg, Deutschland",
         "fr": "Hambourg, Allemagne",
-        "uk": "Гамбург, Німеччина"
+        "uk": "Гамбург, Німеччина",
+        "es": "Hamburgo, Alemania"
       },
       "country": "DE",
       "tags": [
@@ -251,21 +271,23 @@
     },
     {
       "file": "lisbon-praca-do-comercio-marques-de-pombal.walkflow",
-      "revision": 1,
-      "sha256": "5ce1e2df088af8a379d274d5de546f2b3d9b6102fd52bc9e9f70f67bb99121bf",
-      "chars": 9866,
+      "revision": 2,
+      "sha256": "804c66e84deb268791e6131d797d235362201c7ab8aeafdb7172108af8781a85",
+      "chars": 11860,
       "length": 2680,
       "name": {
         "en": "Praça do Comércio to Marquês de Pombal",
         "de": "Von der Praça do Comércio zur Praça Marquês de Pombal",
         "fr": "De la Praça do Comércio à la Praça Marquês de Pombal",
-        "uk": "Від Праса-ду-Комерсіу до площі Маркіза де Помбала"
+        "uk": "Від Праса-ду-Комерсіу до площі Маркіза де Помбала",
+        "es": "De la Praça do Comércio a Marquês de Pombal"
       },
       "place": {
         "en": "Lisbon, Portugal",
         "de": "Lissabon, Portugal",
         "fr": "Lisbonne, Portugal",
-        "uk": "Лісабон, Португалія"
+        "uk": "Лісабон, Португалія",
+        "es": "Lisboa, Portugal"
       },
       "country": "PT",
       "tags": [
@@ -275,21 +297,23 @@
     },
     {
       "file": "lviv-opera-high-castle.walkflow",
-      "revision": 1,
-      "sha256": "23687a117bc1187b319c61e3481d9590db5eb6b331d37e929cb9e1a66b051103",
-      "chars": 8365,
+      "revision": 2,
+      "sha256": "8fb37da0c61d876c7baf99e67379aea23e1d7e228e81ba94b6cd6803fd8b6182",
+      "chars": 10082,
       "length": 1991,
       "name": {
         "en": "Opera House to the High Castle",
         "de": "Vom Opernhaus zum Hohen Schloss",
         "fr": "De l’Opéra au Haut Château",
-        "uk": "Від Оперного театру до Високого замку"
+        "uk": "Від Оперного театру до Високого замку",
+        "es": "De la Ópera al Castillo Alto"
       },
       "place": {
         "en": "Lviv, Ukraine",
         "de": "Lwiw, Ukraine",
         "fr": "Lviv, Ukraine",
-        "uk": "Львів, Україна"
+        "uk": "Львів, Україна",
+        "es": "Leópolis, Ucrania"
       },
       "country": "UA",
       "tags": [
@@ -300,21 +324,23 @@
     },
     {
       "file": "munich-frauenkirche-chinesischer-turm.walkflow",
-      "revision": 1,
-      "sha256": "4b6820eb6cedfbedc639440dbb806fefc53facf7194dcb5dfb30ac655fa15f07",
-      "chars": 9497,
+      "revision": 2,
+      "sha256": "01d3494a7eb90a64c6bcfa5c782ecd46bc7814a331aa009dbcd91fc9f426d247",
+      "chars": 11376,
       "length": 2915,
       "name": {
         "en": "Frauenkirche to the Chinese Tower",
         "de": "Von der Frauenkirche zum Chinesischen Turm",
         "fr": "De la Frauenkirche à la Tour chinoise",
-        "uk": "Від Фраенкірхе до Китайської вежі"
+        "uk": "Від Фраенкірхе до Китайської вежі",
+        "es": "De la Frauenkirche a la Torre China"
       },
       "place": {
         "en": "Munich, Germany",
         "de": "München, Deutschland",
         "fr": "Munich, Allemagne",
-        "uk": "Мюнхен, Німеччина"
+        "uk": "Мюнхен, Німеччина",
+        "es": "Múnich, Alemania"
       },
       "country": "DE",
       "tags": [
@@ -325,21 +351,23 @@
     },
     {
       "file": "munich-kleinhesseloher-see.walkflow",
-      "revision": 1,
-      "sha256": "b83e9883c4d02f067dd7702262c3e2c2542eaf992e3f9b2b8c1862c3d9ea4269",
-      "chars": 5955,
+      "revision": 2,
+      "sha256": "951f9b61d6a01d2830d3b982fc3d8f4460672a84658c371679902e9d22067b55",
+      "chars": 7013,
       "length": 1605,
       "name": {
         "en": "Kleinhesseloher See Loop",
         "de": "Kleinhesseloher-See-Runde",
         "fr": "Tour du Kleinhesseloher See",
-        "uk": "Коло озера Кляйнгессельоер-Зее"
+        "uk": "Коло озера Кляйнгессельоер-Зее",
+        "es": "Vuelta al Kleinhesseloher See"
       },
       "place": {
         "en": "Munich, Germany",
         "de": "München, Deutschland",
         "fr": "Munich, Allemagne",
-        "uk": "Мюнхен, Німеччина"
+        "uk": "Мюнхен, Німеччина",
+        "es": "Múnich, Alemania"
       },
       "country": "DE",
       "tags": [
@@ -350,21 +378,23 @@
     },
     {
       "file": "oakland-lake-merritt.walkflow",
-      "revision": 1,
-      "sha256": "f89ea97c45f7d89dd4b72111bb8e4366202d59667d9cea56c5a0756f9a4c19ff",
-      "chars": 10342,
+      "revision": 2,
+      "sha256": "02d3b9ba7c1de601bc71563cdfd2819aa052378b4aca97c0442a7660bf52a963",
+      "chars": 11797,
       "length": 5116,
       "name": {
         "en": "Lake Merritt Loop",
         "de": "Lake-Merritt-Runde",
         "fr": "Tour du lac Merritt",
-        "uk": "Коло озера Мерритт"
+        "uk": "Коло озера Мерритт",
+        "es": "Vuelta al lago Merritt"
       },
       "place": {
         "en": "Oakland, USA",
         "de": "Oakland, USA",
         "fr": "Oakland, États-Unis",
-        "uk": "Окленд, США"
+        "uk": "Окленд, США",
+        "es": "Oakland, EE. UU."
       },
       "country": "US",
       "tags": [
@@ -375,21 +405,23 @@
     },
     {
       "file": "paris-notre-dame-concorde.walkflow",
-      "revision": 1,
-      "sha256": "ca5cc63fa9a30f368c8f6dbcae187e42d459a62abd9bcc44c744f50017b5d817",
-      "chars": 9701,
+      "revision": 2,
+      "sha256": "5fb684b29de71b7c5d3f88efbb8443fc61a793becb9362fffc581eaf15980181",
+      "chars": 11580,
       "length": 3304,
       "name": {
         "en": "Notre-Dame to Place de la Concorde",
         "de": "Von Notre-Dame zur Place de la Concorde",
         "fr": "De Notre-Dame à la place de la Concorde",
-        "uk": "Від Нотр-Дам до площі Згоди"
+        "uk": "Від Нотр-Дам до площі Згоди",
+        "es": "De Notre-Dame a la plaza de la Concordia"
       },
       "place": {
         "en": "Paris, France",
         "de": "Paris, Frankreich",
         "fr": "Paris, France",
-        "uk": "Париж, Франція"
+        "uk": "Париж, Франція",
+        "es": "París, Francia"
       },
       "country": "FR",
       "tags": [
@@ -399,21 +431,23 @@
     },
     {
       "file": "prague-charles-bridge-wenceslas-square.walkflow",
-      "revision": 1,
-      "sha256": "fec3b304f680e9c9a0cc82d4136ec0fcce8ddb887e0e547560851e114a06b474",
-      "chars": 9338,
+      "revision": 2,
+      "sha256": "4079eefab4bfa441c742415df5fca21fc47ebbf34dfa0bc6e7ecd147868d15f4",
+      "chars": 11244,
       "length": 2783,
       "name": {
         "en": "Charles Bridge to Wenceslas Square",
         "de": "Von der Karlsbrücke zum Wenzelsplatz",
         "fr": "Du pont Charles à la place Venceslas",
-        "uk": "Від Карлового мосту до Вацлавської площі"
+        "uk": "Від Карлового мосту до Вацлавської площі",
+        "es": "Del puente de Carlos a la plaza de Wenceslao"
       },
       "place": {
         "en": "Prague, Czechia",
         "de": "Prag, Tschechien",
         "fr": "Prague, Tchéquie",
-        "uk": "Прага, Чехія"
+        "uk": "Прага, Чехія",
+        "es": "Praga, Chequia"
       },
       "country": "CZ",
       "tags": [
@@ -423,21 +457,23 @@
     },
     {
       "file": "rome-colosseum-piazza-navona.walkflow",
-      "revision": 1,
-      "sha256": "9c78a1cea2c307860e7f5c05e0f24e9869b09db63e4a319adf3263c0bb3de1f4",
-      "chars": 10163,
+      "revision": 2,
+      "sha256": "07f20e8b72a108060028535283549aa1dc6226b62ba505ee543fc6e0527f34e4",
+      "chars": 11981,
       "length": 2792,
       "name": {
         "en": "Colosseum to Piazza Navona",
         "de": "Vom Kolosseum zur Piazza Navona",
         "fr": "Du Colisée à la place Navone",
-        "uk": "Від Колізею до П’яцца Навона"
+        "uk": "Від Колізею до П’яцца Навона",
+        "es": "Del Coliseo a la Piazza Navona"
       },
       "place": {
         "en": "Rome, Italy",
         "de": "Rom, Italien",
         "fr": "Rome, Italie",
-        "uk": "Рим, Італія"
+        "uk": "Рим, Італія",
+        "es": "Roma, Italia"
       },
       "country": "IT",
       "tags": [
@@ -447,21 +483,23 @@
     },
     {
       "file": "seattle-green-lake.walkflow",
-      "revision": 1,
-      "sha256": "8bc65bf9d66d211116969effe414a60a664474537663b1f28e3532c321fa726e",
-      "chars": 7581,
+      "revision": 2,
+      "sha256": "c4fe61ebb757c8538705aea6bd5238d2d343bb2cc6a5e6525c60b02cc6d6c361",
+      "chars": 8672,
       "length": 4633,
       "name": {
         "en": "Green Lake Loop",
         "de": "Green-Lake-Runde",
         "fr": "Tour de Green Lake",
-        "uk": "Коло озера Грін-Лейк"
+        "uk": "Коло озера Грін-Лейк",
+        "es": "Vuelta al Green Lake"
       },
       "place": {
         "en": "Seattle, USA",
         "de": "Seattle, USA",
         "fr": "Seattle, États-Unis",
-        "uk": "Сіетл, США"
+        "uk": "Сіетл, США",
+        "es": "Seattle, EE. UU."
       },
       "country": "US",
       "tags": [
@@ -472,21 +510,23 @@
     },
     {
       "file": "tokyo-imperial-palace.walkflow",
-      "revision": 1,
-      "sha256": "5a21cdf7cd09ed2d7b83a7bae7fa77353d68ebbac73ae08754897bcb6dbb06a0",
-      "chars": 4286,
+      "revision": 2,
+      "sha256": "589c45eca4173c9bfdc8ef62af64b2dd8410be452df8876981679a020b915ad4",
+      "chars": 4562,
       "length": 6259,
       "name": {
         "en": "Imperial Palace Loop",
         "de": "Kaiserpalast-Runde Tokio",
         "fr": "Tour du palais impérial de Tokyo",
-        "uk": "Коло Імператорського палацу"
+        "uk": "Коло Імператорського палацу",
+        "es": "Vuelta al Palacio Imperial de Tokio"
       },
       "place": {
         "en": "Tokyo, Japan",
         "de": "Tokio, Japan",
         "fr": "Tokyo, Japon",
-        "uk": "Токіо, Японія"
+        "uk": "Токіо, Японія",
+        "es": "Tokio, Japón"
       },
       "country": "JP",
       "tags": [
@@ -496,21 +536,23 @@
     },
     {
       "file": "vienna-ringstrasse.walkflow",
-      "revision": 1,
-      "sha256": "ab2f55846bb1ec1d8f1dff27558f5c2321a24e72cadfa212a9416ea6e836997f",
-      "chars": 4750,
+      "revision": 2,
+      "sha256": "91c908bd872f8ab3551d1d83a04104997c80e3bd1e3eceaa40b5c93229c04208",
+      "chars": 5095,
       "length": 5464,
       "name": {
         "en": "Vienna Ringstraße Loop",
         "de": "Wiener-Ringstraße-Runde",
         "fr": "Tour du Ring de Vienne",
-        "uk": "Коло Рінгштрасе у Відні"
+        "uk": "Коло Рінгштрасе у Відні",
+        "es": "Vuelta a la Ringstraße de Viena"
       },
       "place": {
         "en": "Vienna, Austria",
         "de": "Wien, Österreich",
         "fr": "Vienne, Autriche",
-        "uk": "Відень, Австрія"
+        "uk": "Відень, Австрія",
+        "es": "Viena, Austria"
       },
       "country": "AT",
       "tags": [
