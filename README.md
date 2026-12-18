@@ -29,7 +29,8 @@ tests/              tests of those scripts: node --test
 3. Put the file in `routes/`. The name uses lower-case letters, digits, `.`, `_`, `-` and ends in `.walkflow`,
    e.g. `alster-rundweg.walkflow`. Do not change the line endings (the file is hashed as it is).
 4. Open a pull request with the file: **one route per pull request**. **Do not touch `index.json`**: it is written by CI after the
-   merge, from the files. CI checks the file and fails if the pull request changes more than one file in `routes/`, or if the file is
+   merge, from the files. CI checks the file and fails if the pull request changes more than one file in `routes/` (the maintainer's
+   own pull requests apart), or if the file is
    not a valid package, has no `license`, has a waypoint far from the route, or is a copy of another file. CI also writes a
    **map of the route** as a comment into the pull request, and changes it on every push, so you and the reviewer can see where the
    route goes without opening the file (see [Reviewing a route](#reviewing-a-route)).
@@ -64,7 +65,8 @@ writes with the app's own writer, so a drift shows in the CI of this repository.
 ## Reviewing a route
 
 **One route per pull request.** A review looks at one map and one set of texts, and a route that is not right can be sent back without
-holding up the others. The check fails a pull request that adds, changes, deletes or renames more than one file in `routes/`. A failed
+holding up the others. The check fails a pull request that adds, changes, deletes or renames more than one file in `routes/`; only
+the maintainer's own pull requests are exempt, for work across all routes such as a new language. A failed
 check only blocks the merge if the repository requires it (Settings → Branches → require the status check `check`); a maintainer can
 always merge anyway.
 
@@ -132,7 +134,7 @@ what it was made from.
 4. **Waypoints and texts.** Take the coordinates of a place from OpenStreetMap (the waypoint has to be within 150 m of the route; the
    script says which one is not) and the facts from sources you have read, not from memory. Where sources disagree, say less (a decade
    instead of a year) rather than pick one. A name is up to 80 characters, a waypoint text up to 300, a description up to 1000; a longer
-   one is refused. Keep the languages of the existing routes (`en`, `de`, `fr`, `uk`) and have the French and Ukrainian read.
+   one is refused. Keep the languages of the existing routes (`en`, `de`, `fr`, `uk`, `es`) and have the French, Ukrainian and Spanish read.
 5. **Open a pull request** from a branch with the route file (and its spec): one route per pull request, see "Reviewing a route". The
    spec is in `specs/`, which the one-route rule does not count; `index.json` is written by CI after the merge.
 

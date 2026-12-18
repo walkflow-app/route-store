@@ -1,18 +1,20 @@
 {
   "format": "walkflow-route",
   "version": 1,
-  "revision": 1,
+  "revision": 2,
   "name": {
     "en": "Central Park Reservoir Loop",
     "de": "Central-Park-Reservoir-Runde",
     "fr": "Tour du réservoir de Central Park",
-    "uk": "Коло водосховища Центрального парку"
+    "uk": "Коло водосховища Центрального парку",
+    "es": "Vuelta al Reservoir de Central Park"
   },
   "place": {
     "en": "New York, USA",
     "de": "New York, USA",
     "fr": "New York, États-Unis",
-    "uk": "Нью-Йорк, США"
+    "uk": "Нью-Йорк, США",
+    "es": "Nueva York, EE. UU."
   },
   "country": "US",
   "defaultSpeed": 4,
@@ -28,7 +30,8 @@
     "en": "The Stephanie and Fred Shuman Running Track, 2.54 km (1.58 miles) around the Jacqueline Kennedy Onassis Reservoir in Central Park, between 86th and 96th Street. The reservoir was built from 1858 to 1862 and taken out of service as a water supply in 1993. It was renamed in 1994 after Jacqueline Kennedy Onassis, who jogged here.",
     "de": "Die Stephanie and Fred Shuman Running Track, 2,54 km (1,58 Meilen) rund um das Jacqueline Kennedy Onassis Reservoir im Central Park, zwischen der 86. und der 96. Straße. Das Becken wurde von 1858 bis 1862 gebaut und 1993 als Wasserspeicher außer Betrieb genommen. 1994 wurde es nach Jacqueline Kennedy Onassis benannt, die hier joggte.",
     "fr": "Le Stephanie and Fred Shuman Running Track, 2,54 km (1,58 mile) autour du réservoir Jacqueline Kennedy Onassis, dans Central Park, entre la 86e et la 96e Rue. Le réservoir a été construit de 1858 à 1862 et mis hors service comme réserve d’eau en 1993. Il porte depuis 1994 le nom de Jacqueline Kennedy Onassis, qui y faisait son jogging.",
-    "uk": "Бігова доріжка імені Стефані та Фреда Шуманів завдовжки 2,54 км (1,58 милі) навколо водосховища імені Жаклін Кеннеді Онассіс у Центральному парку, між 86-ю та 96-ю вулицями. Водосховище збудовано в 1858–1862 роках, а як джерело води воно вийшло з експлуатації 1993 року. 1994 року його названо на честь Жаклін Кеннеді Онассіс, яка тут бігала підтюпцем."
+    "uk": "Бігова доріжка імені Стефані та Фреда Шуманів завдовжки 2,54 км (1,58 милі) навколо водосховища імені Жаклін Кеннеді Онассіс у Центральному парку, між 86-ю та 96-ю вулицями. Водосховище збудовано в 1858–1862 роках, а як джерело води воно вийшло з експлуатації 1993 року. 1994 року його названо на честь Жаклін Кеннеді Онассіс, яка тут бігала підтюпцем.",
+    "es": "La pista Stephanie and Fred Shuman Running Track, de 2,54 km, rodea el embalse Jacqueline Kennedy Onassis en Central Park, entre las calles 86 y 96. El embalse se construyó entre 1858 y 1862 y dejó de usarse para el suministro de agua en 1993. En 1994 se rebautizó en honor a Jacqueline Kennedy Onassis, que salía a correr aquí."
   },
   "points": [
     [40.782163, -73.962538],
