@@ -1,7 +1,7 @@
 import { describe, it } from 'node:test';
 import { expect } from './expect.mjs';
 // @ts-expect-error plain script without types, also run by node in CI
-import { checkFix, classify, decide, failedFixRuns, holdLabel, LIMITS, marker, parseVerdict, quiet, resolveMember, reviewEvent, reviewedLocally, REVIEWER, WRITER } from '../scripts/agent-pipeline.mjs';
+import { bumpProblem, checkFix, classify, decide, failedFixRuns, holdLabel, LIMITS, marker, parseVerdict, quiet, resolveMember, reviewEvent, reviewedLocally, REQUIRED_CHECKS, REVIEWER, WRITER } from '../scripts/agent-pipeline.mjs';
 // @ts-expect-error plain script without types, also run by node in CI
 
 const HEAD = 'h'.repeat(40);
@@ -39,6 +39,7 @@ interface State {
   failedFixes: number;
   headKicked: boolean;
   localReview: boolean;
+  bumpProblem?: string | null;
 }
 
 /** A pull request that is reviewed OK, green and mergeable; each test changes one thing */
@@ -342,6 +343,14 @@ describe('reviewed locally: no review on GitHub', () => {
     expect(reviewedLocally(person, merge(), reviewed)).toBe(true);
     expect(reviewedLocally(person, merge(), commit('fix: x'))).toBe(false);
     expect(reviewedLocally(person, merge({ committer: { login: 'someone' } }), reviewed)).toBe(false);
+  });
+
+  it('keeps it over several merges of main in a row, and stops at the first commit that is not one', () => {
+    expect(reviewedLocally(person, merge(), merge(), reviewed)).toBe(true);
+    expect(reviewedLocally(person, merge(), merge(), commit('fix: x'))).toBe(false);
+    expect(reviewedLocally(person, merge(), commit('fix: x'), reviewed)).toBe(false);
+    expect(reviewedLocally(person, merge(), merge({ committer: { login: 'someone' } }), reviewed)).toBe(false);
+    expect(reviewedLocally(person, merge(), merge())).toBe(false);
   });
 
   it('counts as OK; a review of the commit on GitHub counts before it', () => {

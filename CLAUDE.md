@@ -52,14 +52,17 @@ public repository without the maintainer agreeing.
 - **Stop list** (only these wait for the maintainer): approving a feature; scope, non-goals, what a person sees; a new runtime
   dependency; data that leaves the device or a new third party; money or an account; the treadmill and `/hardware-ok`; facts only
   the maintainer has; secrets, settings, rulesets; publishing; the rules themselves (`CLAUDE.md`, `.claude/`, workflows, gates).
+- **Between the steps** of approved or requested work an agent does not ask: it starts the next one and says so (review, issue,
+  pull request, merge where nothing waits for the maintainer). After a merge it cleans up unasked: its own branch, its own
+  servers, `main` pulled, the board, the roadmap.
 - **Handing back:** for a stop-list item the label `needs-maintainer` and a line `Stop: <item>`; anything else is yours to decide,
   or `stuck` (the pipeline's label; the PM looks). A material spec gap: a `Spec gap:` comment with a proposal and `Stop:`.
 - **A rule that does not fit:** follow the principles as far as you can, and write the rule with a proposed change under
   **Process notes** in your pull request or last comment. Never loosen a rule in your own run.
 
 **In this repository** there is no belt code: a route is one file in `routes/` with its spec, one route per pull request, checked
-by the route reviewer. The agent pipeline of walkflow runs here too (`scripts/agent-pipeline.mjs`, the same file with this
-repository's lists in `scripts/paths.mjs`, both empty, and the required checks `check`, `tests` and `released-app`): once the maintainer sets the
+by the route reviewer. The agent pipeline of walkflow runs here too (`scripts/agent-pipeline.mjs`, the same file, copied
+from there; what differs is in `scripts/pipeline-config.mjs`, and `scripts/paths.mjs` is empty): once the maintainer sets the
 repository variable `AGENT_PIPELINE` to `on`, a route that the route reviewer passes and CI accepts is merged by the pipeline.
 Protected, for the maintainer: `.github/`, `.claude/`, `CLAUDE.md`, `README.md` (the instructions), `scripts/`, `tests/` and `index.json`. A fix after a review is always reviewed again.
 
