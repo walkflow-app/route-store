@@ -329,7 +329,7 @@ describe('reviewed locally: no review on GitHub', () => {
   const reviewed = commit('fix: x\n\nLocal-Review: done\n');
   const merge = (over = {}) => ({
     commit: { message: "Merge branch 'main' into x", verification: { verified: true } },
-    committer: { login: 'web-flow' }, parents: [{ sha: 'a' }, { sha: 'b' }], ...over,
+    committer: { login: 'web-flow' }, parents: [{ sha: 'a' }, { sha: 'b' }], ofMain: true, ...over,
   });
 
   it('reads the line of the head commit, on a person\'s pull request only', () => {
@@ -351,6 +351,9 @@ describe('reviewed locally: no review on GitHub', () => {
     expect(reviewedLocally(person, merge(), commit('fix: x'), reviewed)).toBe(false);
     expect(reviewedLocally(person, merge(), merge({ committer: { login: 'someone' } }), reviewed)).toBe(false);
     expect(reviewedLocally(person, merge(), merge())).toBe(false);
+    // A merge GitHub made, but of another branch than main: nobody reviewed that
+    expect(reviewedLocally(person, merge({ ofMain: false }), reviewed)).toBe(false);
+    expect(reviewedLocally(person, merge(), merge({ ofMain: undefined }), reviewed)).toBe(false);
   });
 
   it('counts as OK; a review of the commit on GitHub counts before it', () => {
